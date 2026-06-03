@@ -23,6 +23,27 @@ Instead of inspecting raw `.xaml` files, FlowLens provides a human-readable work
 3. Install the extension from VSIX.
 4. Open any UiPath workflow (`.xaml`) using FlowLens.
 
+## Troubleshooting
+
+### Extension cannot be installed because it is not in the allowed list
+
+Some Cursor installations may use an extension allow list.
+
+Add the following extension ID to your allowed extensions:
+
+`kcancakan.flowlens`
+
+Example:
+
+```json
+{
+  "extensions.allowed": {
+    "kcancakan.flowlens": true,
+    "git": true,
+    ...
+  }
+}
+```
 ## Notes
 
 * Read-only visualizer
